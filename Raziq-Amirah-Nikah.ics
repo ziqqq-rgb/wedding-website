@@ -12,5 +12,15 @@ SUMMARY:Nikah Ceremony: Raziq & Amirah
 LOCATION:Masjid Ar-Raudhah\, Persiaran Pulau Angsa\, Seksyen U10\, 40170 Shah Alam\, Malaysia
 DESCRIPTION:We joyfully invite you to witness the Nikah Ceremony of Raziq & Amirah at Masjid Ar-Raudhah\, Seksyen U10\, Shah Alam on Saturday\, 26 December 2026 at 8:30 AM.
 STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nikah Ceremony in 2 days
+TRIGGER:-P2D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nikah Ceremony tomorrow
+TRIGGER:-P1D
+END:VALARM
 END:VEVENT
 END:VCALENDAR

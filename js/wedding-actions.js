@@ -78,6 +78,17 @@
       "LOCATION:" + escapeIcsText(cfg.location),
       "DESCRIPTION:" + escapeIcsText(cfg.description),
       "STATUS:CONFIRMED",
+      // Reminders: 2 days before and 1 day before
+      "BEGIN:VALARM",
+      "ACTION:DISPLAY",
+      "DESCRIPTION:Nikah Ceremony in 2 days",
+      "TRIGGER:-P2D",
+      "END:VALARM",
+      "BEGIN:VALARM",
+      "ACTION:DISPLAY",
+      "DESCRIPTION:Nikah Ceremony tomorrow",
+      "TRIGGER:-P1D",
+      "END:VALARM",
       "END:VEVENT",
       "END:VCALENDAR"
     ];
