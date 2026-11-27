@@ -872,3 +872,24 @@ body {
 .js .animate-box.is-revealed {
   opacity: 1 !important;
 }
+
+/* Vinyl music button (top right) */
+.music-toggle {
+  position: fixed;
+  top: calc(14px + env(safe-area-inset-top, 0px));
+  right: 14px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  z-index: 9999;
+  opacity: 0.85;
+}
+.music-toggle:hover { opacity: 1; }
+.music-toggle svg { display: block; }
+.music-toggle.is-playing svg { animation: vinyl-spin 4s linear infinite; }
+@keyframes vinyl-spin { to { transform: rotate(360deg); } }
