@@ -1,8 +1,8 @@
 $(document).ready(function() {
   let clock;
 
-  // Nikah Ceremony: 26 December 2026 at 9:00 AM Malaysia Time (UTC+08:00)
-  const targetTimestamp = Date.parse("2026-12-26T09:00:00+08:00");
+  // Nikah Ceremony: 26 December 2026 at 8:00 AM Malaysia Time (UTC+08:00)
+  const targetTimestamp = Date.parse("2026-12-26T08:00:00+08:00");
   const nowTimestamp = Date.now();
   const diff = Math.floor((targetTimestamp - nowTimestamp) / 1000);
 

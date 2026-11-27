@@ -9,15 +9,15 @@
    * =====================================================================
    */
   window.WEDDING_CONFIG = {
-    rsvpFormUrl: "",
+    rsvpFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc5h6ZBUV30Zk9EsGVs34-z8l2KEXjGqnAELKMQGdFCLsEBXg/viewform",
     eventTitle: "Nikah Ceremony: Raziq & Amirah",
-    startISO: "2026-12-26T09:00:00+08:00",
+    startISO: "2026-12-26T08:00:00+08:00",
     endISO: "2026-12-26T12:00:00+08:00",
     timezone: "Asia/Kuala_Lumpur",
     location:
       "Masjid Ar-Raudhah, Persiaran Pulau Angsa, Seksyen U10, 40170 Shah Alam, Malaysia",
     description:
-      "We joyfully invite you to witness the Nikah Ceremony of Raziq & Amirah at Masjid Ar-Raudhah, Seksyen U10, Shah Alam on Saturday, 26 December 2026 at 9:00 AM."
+      "We joyfully invite you to witness the Nikah Ceremony of Raziq & Amirah at Masjid Ar-Raudhah, Seksyen U10, Shah Alam on Saturday, 26 December 2026 at 8:00 AM."
   };
 
   function toUtcCompact(isoString) {
