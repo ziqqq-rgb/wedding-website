@@ -1,0 +1,874 @@
+/* Custom mobile-first enhancements & Nikah Ceremony overrides for Raziq & Amirah */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* =======================================================
+ * Navigation Bar (Dark Ink on Light Editorial Canvas)
+ * ======================================================= */
+.fh5co-nav {
+  padding: 22px 0;
+}
+
+.fh5co-nav ul li a {
+  color: #555555;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+}
+
+.fh5co-nav ul li a:hover,
+.fh5co-nav ul li a:focus,
+.fh5co-nav ul li.active > a {
+  color: #111111 !important;
+}
+
+.fh5co-nav ul li.nav-rsvp a {
+  border: 1px solid #222222;
+  border-radius: 999px;
+  padding: 6px 18px;
+  margin-left: 8px;
+  color: #222222 !important;
+}
+
+.fh5co-nav ul li.nav-rsvp a:hover {
+  background: #222222;
+  color: #ffffff !important;
+}
+
+.fh5co-nav-toggle.fh5co-nav-white > i,
+.fh5co-nav-toggle.fh5co-nav-white > i::before,
+.fh5co-nav-toggle.fh5co-nav-white > i::after {
+  background: #222222 !important;
+  color: #222222 !important;
+}
+
+.fh5co-nav-toggle.active i {
+  background: transparent !important;
+}
+
+@media screen and (max-width: 768px) {
+  .fh5co-nav {
+    padding: 14px 0;
+  }
+  .fh5co-nav-toggle {
+    top: 12px;
+    right: 12px;
+    min-width: 44px;
+    min-height: 44px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+  #fh5co-offcanvas ul li a {
+    display: block;
+    padding: 12px 0;
+    font-size: 18px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
+
+/* =======================================================
+ * Slide 1: Editorial Two-Photo Invitation Card
+ * ======================================================= */
+#fh5co-header.fh5co-cover.nikah-editorial-hero {
+  height: auto;
+  min-height: 100vh;
+  min-height: 100svh;
+  background: #ececea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 44px 16px 56px;
+}
+
+.invite-hero-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.invite-paper-card {
+  width: 100%;
+  max-width: 500px;
+  background: #ffffff;
+  padding: 50px 42px 44px;
+  text-align: center;
+  box-shadow: 0 22px 55px -18px rgba(0, 0, 0, 0.14);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.invite-script-title {
+  font-family: "Sacramento", cursive !important;
+  font-size: clamp(50px, 11vw, 72px);
+  font-weight: 400;
+  line-height: 1.05;
+  color: #181818;
+  margin: 0 0 8px 0;
+}
+
+.invite-married-sub {
+  font-family: "Work Sans", Arial, sans-serif;
+  font-size: clamp(13px, 2.8vw, 17px);
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #222222;
+  margin: 0 0 34px 0;
+}
+
+.invite-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  max-width: 390px;
+  margin: 0 auto;
+}
+
+.invite-photo-slot {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  overflow: hidden;
+  background: #f1f0ec;
+  position: relative;
+}
+
+.invite-photo-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.invite-photo-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #8a8882;
+  border: 1px dashed #cfccc4;
+  background: linear-gradient(145deg, #f6f5f2 0%, #eae8e2 100%);
+  font-family: "Work Sans", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.invite-couple-names {
+  font-family: "Work Sans", Arial, sans-serif;
+  font-size: clamp(16px, 3.6vw, 20px);
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #1d1d1d;
+  margin: 34px 0 10px 0;
+}
+
+.invite-plus {
+  margin: 0 4px;
+  font-weight: 400;
+}
+
+.invite-date-place {
+  font-family: "Work Sans", Arial, sans-serif;
+  font-size: clamp(11px, 2.5vw, 13px);
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #4a4a4a;
+  margin: 0 0 6px 0;
+}
+
+.invite-sep {
+  margin: 0 6px;
+  color: #888888;
+}
+
+.invite-ceremony-note {
+  font-family: "Work Sans", Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #777777;
+  margin: 0;
+}
+
+/* FlipClock Responsive Centering (Dark Labels on Light Canvas) */
+.flipTimebox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 26px 0 20px !important;
+  overflow: visible;
+}
+
+.flipTimebox .flip-clock-wrapper {
+  margin: 0 auto !important;
+  padding: 0 !important;
+  width: auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+
+.flipTimebox.flipTimebox--light .flip-clock-divider .flip-clock-label {
+  color: #333333 !important;
+  font-family: "Sofia Sans Condensed", sans-serif !important;
+  font-size: 13px !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.flipTimebox.flipTimebox--light .flip-clock-dot {
+  background: #333333;
+}
+
+/* Hero Action Buttons */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.hero-actions .btn.btn-save-date {
+  padding: 9px 20px;
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #1d1d1d !important;
+  color: #ffffff !important;
+  border: 1.5px solid #1d1d1d !important;
+  border-radius: 999px;
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  margin: 0;
+}
+
+.hero-actions .btn.btn-save-date:hover,
+.hero-actions .btn.btn-save-date:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.35) !important;
+}
+
+.hero-actions .btn.btn-venue-jump {
+  padding: 9px 18px;
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff !important;
+  color: #1d1d1d !important;
+  border: 1.5px solid #1d1d1d !important;
+  border-radius: 999px;
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.hero-actions .btn.btn-venue-jump:hover {
+  background: #f2f2f0 !important;
+}
+
+@media screen and (max-width: 767px) {
+  #fh5co-header.fh5co-cover.nikah-editorial-hero {
+    padding: 28px 14px 44px;
+  }
+
+  .invite-paper-card {
+    padding: 36px 20px 32px;
+  }
+
+  .invite-married-sub {
+    margin-bottom: 24px;
+  }
+
+  .invite-photo-pair {
+    gap: 12px;
+  }
+
+  .invite-couple-names {
+    margin-top: 26px;
+  }
+
+  .hero-actions .btn.btn-save-date,
+  .hero-actions .btn.btn-venue-jump {
+    min-height: 40px;
+    padding: 9px 18px;
+    font-size: 14px;
+  }
+
+  .flipTimebox {
+    margin: 22px 0 26px !important;
+  }
+
+  /* Compact, centered FlipClock on 320px-480px phones */
+  .flipTimebox .flip-clock-wrapper {
+    transform: scale(0.78);
+    transform-origin: center center;
+  }
+
+  .flipTimebox .flip-clock-wrapper ul {
+    width: 34px !important;
+    height: 50px !important;
+    line-height: 50px !important;
+    margin: 2px !important;
+  }
+
+  .flipTimebox .flip-clock-wrapper ul.flip {
+    width: 34px !important;
+    margin-left: 2px !important;
+  }
+
+  .flipTimebox .flip-clock-wrapper ul li {
+    width: 34px !important;
+    line-height: 50px !important;
+  }
+
+  .flipTimebox .flip-clock-wrapper ul li a div div.inn {
+    font-size: 30px !important;
+  }
+
+  .flipTimebox .flip-clock-divider {
+    width: 12px !important;
+    height: 50px !important;
+  }
+
+  .flipTimebox .flip-clock-dot {
+    width: 5px !important;
+    height: 5px !important;
+    left: 3.5px !important;
+    margin-left: 0 !important;
+  }
+
+  .flipTimebox .flip-clock-divider.days .flip-clock-label {
+    right: -46px !important;
+    width: auto !important;
+  }
+  .flipTimebox .flip-clock-divider.hours .flip-clock-label {
+    right: -50px !important;
+    width: auto !important;
+  }
+  .flipTimebox .flip-clock-divider.minutes .flip-clock-label {
+    right: -56px !important;
+    width: auto !important;
+  }
+  .flipTimebox .flip-clock-divider.seconds .flip-clock-label {
+    right: -58px !important;
+    width: auto !important;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .flipTimebox .flip-clock-wrapper {
+    transform: scale(0.68);
+  }
+}
+
+/* =======================================================
+ * Slide 2: Nikah Ceremony, Venue Map & RSVP
+ * ======================================================= */
+#fh5co-event {
+  height: auto !important;
+  min-height: auto;
+  float: none !important;
+  padding: 84px 0 88px;
+  background: #f7f7f7;
+}
+
+#fh5co-event .overlay {
+  display: none;
+}
+
+#fh5co-event .fh5co-heading {
+  margin-bottom: 36px;
+}
+
+#fh5co-event .fh5co-heading span {
+  display: block;
+  margin-bottom: 8px;
+  color: #646464;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+#fh5co-event .fh5co-heading h2 {
+  color: #222222;
+  margin-bottom: 0;
+}
+
+#fh5co-event .display-t,
+#fh5co-event .display-tc {
+  height: auto !important;
+  display: block !important;
+}
+
+.nikah-card-wrapper {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+#fh5co-event .event-wrap.nikah-single-card {
+  float: none !important;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  padding: 36px 32px;
+  box-shadow: 0 20px 45px -24px rgba(0, 0, 0, 0.16);
+  text-align: center;
+}
+
+#fh5co-event .event-wrap.nikah-single-card h3 {
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 28px;
+  letter-spacing: 0.14em;
+  color: #1f1f1f;
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.nikah-meta-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.nikah-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 22px;
+  color: #222222;
+}
+
+.nikah-meta-item i {
+  font-size: 20px;
+  color: #444444;
+}
+
+.nikah-venue-details {
+  margin-bottom: 22px;
+}
+
+.nikah-venue-name {
+  font-family: "Work Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 6px 0;
+}
+
+.nikah-venue-address {
+  font-family: "Work Sans", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555555;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.map-embed-frame {
+  width: 100%;
+  height: 270px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: #ececec;
+  margin-bottom: 16px;
+}
+
+.map-embed-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.map-quick-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.btn-map-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  background: #fafafa;
+  color: #222222;
+  font-family: "Work Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.btn-map-link:hover,
+.btn-map-link:focus {
+  background: #efefef;
+  border-color: rgba(0, 0, 0, 0.35);
+  color: #000000;
+}
+
+/* Creative RSVP Block inside Venue Card */
+.rsvp-callout-box {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding-top: 24px;
+  margin-top: 6px;
+}
+
+.rsvp-callout-eyebrow {
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #646464;
+  margin: 0 0 6px 0;
+}
+
+.rsvp-callout-note {
+  font-family: "Work Sans", sans-serif;
+  font-size: 15px;
+  color: #555555;
+  margin: 0 0 18px 0;
+}
+
+.btn-rsvp-featured {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 9px 24px;
+  border-radius: 999px;
+  background: #222222;
+  color: #ffffff !important;
+  border: 2px solid #222222;
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  box-shadow: 0 10px 20px -10px rgba(0, 0, 0, 0.35);
+  transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+  cursor: pointer;
+}
+
+.btn-rsvp-featured:hover,
+.btn-rsvp-featured:focus {
+  background: #000000;
+  border-color: #000000;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 26px -10px rgba(0, 0, 0, 0.45);
+}
+
+.rsvp-card-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-calendar-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #222222 !important;
+  border: 1.5px solid #222222;
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.btn-calendar-secondary:hover,
+.btn-calendar-secondary:focus {
+  background: #f2f2f2;
+}
+
+@media screen and (max-width: 767px) {
+  #fh5co-event {
+    padding: 48px 0 56px;
+  }
+
+  #fh5co-event .event-wrap.nikah-single-card {
+    padding: 24px 16px;
+  }
+
+  .nikah-meta-grid {
+    gap: 14px 20px;
+  }
+
+  .nikah-meta-item {
+    font-size: 19px;
+  }
+
+  .map-embed-frame {
+    height: 220px;
+  }
+
+  .rsvp-card-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-rsvp-featured,
+  .btn-calendar-secondary {
+    width: 100%;
+  }
+}
+
+/* =======================================================
+ * Save Our Date Chooser & RSVP Notice Modal / Bottom Sheet
+ * ======================================================= */
+.nikah-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2500;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.18s ease, visibility 0.18s ease;
+}
+
+.nikah-modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.nikah-modal-card {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 26px 22px 22px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+  position: relative;
+  transform: translateY(12px);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  text-align: left;
+}
+
+.nikah-modal-backdrop.is-open .nikah-modal-card {
+  transform: translateY(0);
+}
+
+.nikah-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background: #f3f3f3;
+  color: #222222;
+  font-size: 22px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.nikah-modal-close:hover {
+  background: #e5e5e5;
+}
+
+.nikah-modal-eyebrow {
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #646464;
+  margin: 0 0 4px 0;
+}
+
+.nikah-modal-title {
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 8px 0;
+  padding-right: 40px;
+}
+
+.nikah-modal-subtitle {
+  font-family: "Work Sans", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555555;
+  margin: 0 0 18px 0;
+}
+
+.nikah-modal-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nikah-modal-option-btn {
+  width: 100%;
+  min-height: 54px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(0, 0, 0, 0.14);
+  background: #ffffff;
+  color: #1a1a1a !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  font-family: "Work Sans", sans-serif;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.nikah-modal-option-btn:hover,
+.nikah-modal-option-btn:focus {
+  background: #f5f5f5;
+  border-color: #222222;
+}
+
+.nikah-modal-option-btn.is-primary {
+  background: #222222;
+  color: #ffffff !important;
+  border-color: #222222;
+}
+
+.nikah-modal-option-btn.is-primary:hover {
+  background: #000000;
+}
+
+.option-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.option-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.option-desc {
+  font-size: 12px;
+  opacity: 0.78;
+}
+
+.nikah-modal-jump {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 12px;
+  padding: 10px;
+  min-height: 44px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #444444;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 767px) {
+  .nikah-modal-backdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .nikah-modal-card {
+    max-width: 100%;
+    border-radius: 20px 20px 0 0;
+    padding: 22px 18px calc(22px + env(safe-area-inset-bottom));
+    transform: translateY(100%);
+  }
+
+  .nikah-modal-backdrop.is-open .nikah-modal-card {
+    transform: translateY(0);
+  }
+}
+
+/* Toast feedback */
+.nikah-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 84px;
+  transform: translateX(-50%) translateY(16px);
+  z-index: 2600;
+  background: #1f1f1f;
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 14px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+  max-width: calc(100vw - 32px);
+  text-align: center;
+}
+
+.nikah-toast.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Ensure animated boxes never get stuck invisible on mobile */
+.js .animate-box.is-revealed {
+  opacity: 1 !important;
+}
