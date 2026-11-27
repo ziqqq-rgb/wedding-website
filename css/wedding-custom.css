@@ -893,3 +893,115 @@ body {
 .music-toggle svg { display: block; }
 .music-toggle.is-playing svg { animation: vinyl-spin 4s linear infinite; }
 @keyframes vinyl-spin { to { transform: rotate(360deg); } }
+
+/* ---------- Itinerary card (Aturcara Majlis) ---------- */
+#fh5co-itinerary {
+  padding: 56px 0 8px;
+  background: #f7f7f7;
+}
+
+.itin-card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  padding: 36px 32px 28px;
+  box-shadow: 0 20px 45px -24px rgba(0, 0, 0, 0.16);
+  text-align: center;
+}
+
+.itin-eyebrow {
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #646464;
+  margin: 0 0 6px 0;
+}
+
+.itin-card h3 {
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 28px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #1f1f1f;
+  margin: 0 0 24px 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.itin-list {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 460px;
+  position: relative;
+}
+
+/* vertical timeline line, centred on the dot column */
+.itin-list::before {
+  content: "";
+  position: absolute;
+  top: 14px;
+  bottom: 14px;
+  left: 106px;
+  width: 1px;
+  background: rgba(201, 169, 110, 0.55);
+}
+
+.itin-item {
+  display: flex;
+  align-items: center;
+  padding: 11px 0;
+  text-align: left;
+}
+
+.itin-time {
+  flex: 0 0 90px;
+  text-align: right;
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f1f1f;
+  line-height: 1;
+}
+
+.itin-time small {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  color: #8a8a8a;
+  margin-left: 4px;
+}
+
+.itin-dot {
+  flex: 0 0 13px;
+  width: 13px;
+  height: 13px;
+  margin: 0 17px 0 10px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid #c9a96e;
+  position: relative;
+  z-index: 1;
+}
+
+/* highlight the akad nikah moment */
+.itin-item:nth-child(5) .itin-dot { background: #c9a96e; }
+.itin-item:nth-child(5) .itin-label { font-weight: 700; color: #1a1a1a; }
+
+.itin-label {
+  flex: 1;
+  font-family: "Work Sans", sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #444444;
+}
+
+@media screen and (max-width: 767px) {
+  #fh5co-itinerary { padding: 40px 0 0; }
+  .itin-card { padding: 26px 16px 18px; }
+  .itin-list::before { left: 90px; }
+  .itin-time { flex-basis: 74px; font-size: 19px; }
+  .itin-time small { display: block; margin: 3px 0 0; }
+  .itin-label { font-size: 14px; }
+}
