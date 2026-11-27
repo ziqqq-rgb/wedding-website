@@ -164,7 +164,20 @@
       btn.addEventListener("click", function (e) {
         e.preventDefault();
         closeOffcanvasIfOpen();
-        openModal("calendar-modal");
+        var ua = navigator.userAgent || "";
+        var isIOS =
+          /iPhone|iPad|iPod/i.test(ua) ||
+          (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+        var isAndroid = /Android/i.test(ua);
+        if (isIOS) {
+          // Opens the native "Add to Calendar" sheet directly
+          window.location.href = "Raziq-Amirah-Nikah.ics";
+        } else if (isAndroid) {
+          // Opens Google Calendar with the event pre-filled
+          window.location.href = buildGoogleCalendarUrl(cfg);
+        } else {
+          openModal("calendar-modal");
+        }
       });
     });
 
