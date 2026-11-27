@@ -1005,3 +1005,82 @@ body {
   .itin-time small { display: block; margin: 3px 0 0; }
   .itin-label { font-size: 14px; }
 }
+
+/* ---------- Contact cards ---------- */
+#fh5co-contact {
+  padding: 8px 0 72px;
+  background: #f7f7f7;
+}
+
+.contact-wrapper {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.contact-title {
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 24px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #1f1f1f;
+  margin: 0 0 22px 0;
+}
+
+.contact-grid {
+  display: flex;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.contact-card {
+  flex: 1 1 0;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  padding: 28px 18px;
+  box-shadow: 0 20px 45px -24px rgba(0, 0, 0, 0.16);
+  text-align: center;
+}
+
+.contact-person + .contact-person {
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.contact-role {
+  font-family: "Sofia Sans Condensed", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #646464;
+  margin: 0 0 6px 0;
+}
+
+.contact-name {
+  font-family: "Work Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 4px 0;
+}
+
+.contact-phone {
+  font-family: "Work Sans", sans-serif;
+  font-size: 15px;
+  color: #555555;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+.contact-phone:hover,
+.contact-phone:focus { color: #c9a96e; text-decoration: none; }
+
+@media screen and (max-width: 480px) {
+  #fh5co-contact { padding: 0 0 56px; }
+  .contact-grid { gap: 10px; }
+  .contact-card { padding: 22px 10px; }
+  .contact-role { font-size: 11px; letter-spacing: 0.12em; }
+  .contact-name { font-size: 16px; }
+  .contact-phone { font-size: 14px; letter-spacing: 0; }
+}
